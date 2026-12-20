@@ -155,11 +155,10 @@ və ya kiçik tərəfə rekursiya, böyük tərəfə dövr (belə ki dərinlik O
 Bu işdə süni intellekt (Claude) istifadə olunub.
 
 - **İdeya/plan mərhələsi:** tapşırığın izahı, Variant B-nin seçimi, iş planı.
-- **Kod yazımı:** `sorting_algorithms.py`, `test_sorting.py` və `benchmark.py` kodları AI ilə hazırlanıb.
+- **Kod yazımı:** `sorting_algorithms.py`, `test_sorting.py` və `benchmark.py` kodlarında AI düzəliş və göstərişləri istifadə olunub.
 - **Debugging/izah:** Quick Sort-da rekursiya limiti və stabillik məsələlərinin izahı.
 - **Sənədləşdirmə:** hesabat strukturu və GitHub-a yükləmə qaydaları üzrə kömək.
-- **Nümunə sorğular (promptlar):** "Variant B üçün Insertion, Merge, Quick Sort-u stabillik göstərən
-  şəkildə Python-da yaz", "6+ test halı yaz", "benchmark kodu və qrafik hazırla",
+- **Nümunə sorğular (promptlar):** "6+ test halı yaz", "benchmark kodu və qrafik hazırla",
   "nəticələrimə əsasən hesabatı doldur".
 - Kodu öz kompüterimdə işlətdim, testləri və ölçmələri özüm apardım, nəticələr 4-cü bölmədəki
   cədvəllərdir. Kodun hər funksiyasını başa düşməyə çalışdım və müdafiədə izah edəcəm.

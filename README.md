@@ -6,7 +6,7 @@ Qarabağ Universiteti, Kompüter Mühəndisliyi, VSA1
 | Növ | Mövzu | Dil | Qovluq |
 |---|---|---|---|
 | Xətti struktur | Linked List | Python | [1_linked_list](1_linked_list) |
-| Axtarış/heş | Hash Table (Separate Chaining, Open Addressing) | C++ | [2_hash_table](2_hash_table) |
+| Axtarış/heş | Hash Table (Separate Chaining, Open Addressing) | Python | [2_hash_table](2_hash_table) |
 | Rekursiv/çeşidləmə | Insertion, Merge, Quick Sort | Python | [3_sorting_variantB](3_sorting_variantB) |
 
 ## II Hissə: Mini-Case (Variant B)

@@ -3,16 +3,12 @@
 Qarabağ Universiteti, Kompüter Mühəndisliyi, VSA1
 
 ## I Hissə: Praktik portfolio
-| Mövzu | Struktur/Alqoritm | Qovluq |
-|---|---|---|
-| 4 | Tək əlaqəli siyahı (xətti) | 1_linked_list |
-| 8 | Heş cədvəli | 2_hash_table |
-| 11 | Merge/Quick Sort | 3_merge_quick_sort |
-| 13 | İkili axtarış ağacı | 4_bst |
+| Növ | Mövzu | Dil | Qovluq |
+|---|---|---|---|
+| Xətti struktur | Linked List | Python | [1_linked_list](1_linked_list) |
+| Axtarış/heş | Hash Table (Separate Chaining, Open Addressing) | C++ | [2_hash_table](2_hash_table) |
+| Rekursiv/çeşidləmə | Insertion, Merge, Quick Sort | Python | [3_sorting_variantB](3_sorting_variantB) |
 
 ## II Hissə: Mini-Case (Variant B)
-E-ticarət məhsul çeşidləmə mühərriki. Hesabat: part2_minicase/REPORT.md
-
-## Necə işlətməli
-python part2_minicase/test_sorting.py
-python part2_minicase/benchmark.py
+E-ticarət məhsul çeşidləmə mühərriki (Insertion, Merge, Quick Sort: stabillik və performans müqayisəsi).
+Tam hesabat: [REPORT.md](3_sorting_variantB/REPORT.md)
